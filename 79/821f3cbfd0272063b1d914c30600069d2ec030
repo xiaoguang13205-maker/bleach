@@ -1,0 +1,66 @@
+.gitignore
+  s_a79d01deb8b80d::t_11238183e996c9 1-6 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a5f77676bae130e35f90f69","tool_type":"agent","tool_id":"Write","line_ranges":[{"Range":[1,6]}]}]}
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "79821f3cbfd0272063b1d914c30600069d2ec030",
+  "prompts": {},
+  "sessions": {
+    "s_a79d01deb8b80d": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a444d24f18806889f782db7",
+        "model": "Doubao-Seed-2.1-Turbo__dev"
+      },
+      "human_author": "trae-agent <trae@bytedance.com>"
+    }
+  },
+  "attestation_metadata": {
+    ".gitignore": [
+      {
+        "hash": "s_a79d01deb8b80d::t_11238183e996c9",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              6
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a5f77676bae130e35f90f69",
+            "tool_type": "agent",
+            "tool_id": "Write",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "remote_transcripts": {
+    "s_a79d01deb8b80d": {
+      "tool": "trae",
+      "conversation_id": "6a444d24f18806889f782db7",
+      "session_id": "6a444d24f18806889f782db7",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_a79d01deb8b80d::t_11238183e996c9": {
+      "tool": "trae",
+      "conversation_id": "6a444d24f18806889f782db7",
+      "session_id": "6a444d24f18806889f782db7",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    }
+  }
+}
